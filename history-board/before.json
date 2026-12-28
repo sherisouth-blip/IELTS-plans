@@ -1,0 +1,2360 @@
+[
+ {
+  "n": 0,
+  "t": "Prologue",
+  "p": [
+   13,
+   15
+  ],
+  "w": [
+   {
+    "e": "grief",
+    "m": "deep sadness, usually because someone died",
+    "x": "After her grandfather died, her *grief* lasted for months.",
+    "yes": "A man cries often in the year after his wife dies.",
+    "no": "A man is annoyed because his bus is late.",
+    "gap": "His ___ was so strong that he could not go to work after the funeral.",
+    "j": "深い悲しみ"
+   },
+   {
+    "e": "lifeless",
+    "m": "dead, or looking dead",
+    "x": "The fish floated in the tank, *lifeless*.",
+    "yes": "A bird lies on the ground and does not move or breathe.",
+    "no": "A bird sits on a branch and sleeps.",
+    "gap": "The insect was ___. It did not move when I touched it.",
+    "j": "生気のない"
+   },
+   {
+    "e": "reassure",
+    "m": "to say something that makes a person less worried",
+    "x": "The nurse *reassured* me that the test would not hurt.",
+    "yes": "“Don’t worry. You are safe here.”",
+    "no": "“Be careful! This is very dangerous!”",
+    "gap": "Please call your mother and ___ her that you are safe.",
+    "j": "安心させる"
+   },
+   {
+    "e": "sympathetic",
+    "m": "kind to someone who has a problem",
+    "x": "My teacher was *sympathetic* when I told her I was sick.",
+    "yes": "“I’m so sorry. That sounds really hard.”",
+    "no": "“That’s your problem, not mine.”",
+    "gap": "I was sad, but my friend was very ___ and listened to me.",
+    "j": "同情的な"
+   },
+   {
+    "e": "encounter",
+    "m": "to meet or see something, often for the first time",
+    "x": "Hikers sometimes *encounter* bears in these mountains.",
+    "yes": "You turn a corner and see a wild fox for the first time.",
+    "no": "You look at the same poster in your room every day.",
+    "gap": "If you ___ a snake on the path, walk away slowly.",
+    "j": "遭遇する"
+   }
+  ],
+  "coming": "Jay remembers a visit to the Philippines when he was a boy. He tries to take care of a very weak puppy, and he learns something hard.",
+  "think": "When a child is very sad, what should the adults around them do?"
+ },
+ {
+  "n": 1,
+  "t": "Wisdom from on High",
+  "p": [
+   16,
+   20
+  ],
+  "w": [
+   {
+    "e": "decline",
+    "m": "to say no politely",
+    "x": "She offered me more cake, but I *declined*.",
+    "yes": "“No, thank you. I’m full.”",
+    "no": "“Yes, please! I’d love some.”",
+    "gap": "I had to ___ the invitation because I was working that night.",
+    "j": "断る"
+   },
+   {
+    "e": "shrug",
+    "m": "to move your shoulders up to say “I don’t know” or “I don’t care”",
+    "x": "I asked him where the keys were, and he just *shrugged*.",
+    "yes": "Someone lifts their shoulders and says nothing.",
+    "no": "Someone nods their head and says yes.",
+    "gap": "If you do not know the answer, you can just ___.",
+    "j": "肩をすくめる"
+   },
+   {
+    "e": "relief",
+    "m": "the good feeling when a worry ends",
+    "x": "It was a *relief* to find my phone.",
+    "yes": "You thought you lost your passport. Then you find it in your bag.",
+    "no": "You wait for exam results and cannot sleep.",
+    "gap": "What a ___! The test was canceled, and I had not studied.",
+    "j": "安堵"
+   },
+   {
+    "e": "overlook",
+    "m": "to not notice something",
+    "x": "I *overlooked* one question on the back page.",
+    "yes": "You miss a small mistake because you read too fast.",
+    "no": "You see a mistake and fix it at once.",
+    "gap": "Check your work slowly, or you may ___ a mistake.",
+    "j": "見下ろす"
+   },
+   {
+    "e": "offend",
+    "m": "to make someone feel hurt or angry by what you say or do",
+    "x": "I didn’t mean to *offend* you. It was only a joke.",
+    "yes": "You laugh at your friend’s accent, and your friend stops talking to you.",
+    "no": "You thank your friend for a gift, and your friend smiles.",
+    "gap": "Think before you speak, so that you do not ___ people.",
+    "j": "不快にさせる"
+   }
+  ],
+  "coming": "Jay and his friend Seth sit on the roof of their school at night. High school is almost over, but Jay does not feel excited.",
+  "think": "Jay does what his parents expect so that nobody is upset. Is that a good way to choose your future?"
+ },
+ {
+  "n": 2,
+  "t": "Unanswered",
+  "p": [
+   21,
+   23
+  ],
+  "w": [
+   {
+    "e": "anguish",
+    "m": "very strong pain in your mind or heart",
+    "x": "We could see the *anguish* on the mother’s face.",
+    "yes": "Parents wait all night for news of their missing child.",
+    "no": "Parents choose a movie to watch.",
+    "gap": "He cried out in ___ when he heard that his brother had died.",
+    "j": "苦悶"
+   },
+   {
+    "e": "falter",
+    "m": "to become weak or unsure, and almost stop",
+    "x": "Her voice *faltered* when she said goodbye.",
+    "yes": "A speaker starts well, then slows down and loses the words.",
+    "no": "A speaker talks clearly from start to finish.",
+    "gap": "His voice began to ___, and he could not finish the sentence.",
+    "j": "口ごもる・ためらう"
+   },
+   {
+    "e": "shaky",
+    "m": "not steady; moving or weak because you are upset or afraid",
+    "x": "He wrote his name with a *shaky* hand.",
+    "yes": "Your hands move when you do not want them to.",
+    "no": "Your hands are strong and still.",
+    "gap": "Her voice was ___ because she was so nervous.",
+    "j": "震える"
+   },
+   {
+    "e": "retreat",
+    "m": "to move back or away",
+    "x": "The dog barked, and the cat *retreated* under the bed.",
+    "yes": "A soldier goes back to a safer place.",
+    "no": "A soldier runs toward the enemy.",
+    "gap": "After the argument, he likes to ___ to his bedroom and be alone.",
+    "j": "退く"
+   },
+   {
+    "e": "mimic",
+    "m": "to copy how someone speaks or moves",
+    "x": "My little brother can *mimic* our teacher’s voice.",
+    "yes": "A boy walks and talks exactly like his father to make people laugh.",
+    "no": "A boy asks his father a question.",
+    "gap": "Some birds can ___ human words.",
+    "j": "まねる"
+   }
+  ],
+  "coming": "It is a quiet Saturday, and Jay is playing a video game. Then his parents come in with terrible news about his cousin Jun.",
+  "think": "Jay and Jun had not talked for a long time. Can you still feel deep sadness for a person you lost touch with?"
+ },
+ {
+  "n": 3,
+  "t": "How He Lived",
+  "p": [
+   24,
+   29
+  ],
+  "w": [
+   {
+    "e": "blurt",
+    "m": "to say something suddenly, without thinking",
+    "x": "“You’re getting a puppy!” he *blurted* out.",
+    "yes": "You say a secret by mistake because you speak too fast.",
+    "no": "You think for a long time before you answer.",
+    "gap": "Don’t ___ out the answer. Wait until I ask you.",
+    "j": "うっかり口にする"
+   },
+   {
+    "e": "casually",
+    "m": "in a relaxed way, as if it is not important",
+    "x": "She *casually* told us that she had won a million dollars.",
+    "yes": "“Oh, by the way, my house burned down,” he says, and eats his lunch.",
+    "no": "“Listen! This is the most important news of my life!”",
+    "gap": "He spoke ___, as if the bad news did not matter.",
+    "j": "何気なく"
+   },
+   {
+    "e": "compassion",
+    "m": "a feeling of care for people who suffer, and a wish to help",
+    "x": "The doctor treated every patient with *compassion*.",
+    "yes": "You see a hungry person, feel for them, and give them food.",
+    "no": "You see a hungry person and walk past.",
+    "gap": "She showed ___ to the homeless man and sat down to talk with him.",
+    "j": "思いやり"
+   },
+   {
+    "e": "suffering",
+    "m": "pain or sadness that lasts",
+    "x": "The war caused great *suffering*.",
+    "yes": "A family has no food or clean water for months.",
+    "no": "A family is bored on a rainy afternoon.",
+    "gap": "The medicine helped to end his ___.",
+    "j": "苦しみ"
+   },
+   {
+    "e": "plead",
+    "m": "to ask for something with strong feeling",
+    "x": "“Please, please don’t go!” she *pleaded*.",
+    "yes": "A boy cries and asks his parents again and again to let him stay.",
+    "no": "A boy tells his parents that he is leaving.",
+    "gap": "He had to ___ with the guard to let him see his son.",
+    "j": "懇願する"
+   }
+  ],
+  "coming": "Jay calls his sister Em and opens a box of old letters from Jun. The letters bring back his cousin’s voice.",
+  "think": "What can an old letter tell you about a person that a photo cannot?"
+ },
+ {
+  "n": 4,
+  "t": "An Improvement to Society",
+  "p": [
+   30,
+   35
+  ],
+  "w": [
+   {
+    "e": "harsh",
+    "m": "hard and unkind; too strong",
+    "x": "Two weeks without a phone is a *harsh* punishment.",
+    "yes": "A student is sent home for a week because he was one minute late.",
+    "no": "A student gets a second chance.",
+    "gap": "The judge was very ___ and gave him the longest time in prison.",
+    "j": "厳しい"
+   },
+   {
+    "e": "trial",
+    "m": "the time in court when people decide if someone did a crime",
+    "x": "The *trial* lasted three weeks, and then the judge decided.",
+    "yes": "A judge listens to both sides before anyone is punished.",
+    "no": "A police officer stops a car.",
+    "gap": "He says he is innocent, and he will prove it at his ___.",
+    "j": "裁判"
+   },
+   {
+    "e": "addict",
+    "m": "a person who cannot stop using something harmful, such as drugs",
+    "x": "The center helps *addicts* to stop using drugs.",
+    "yes": "A man wants to stop taking a drug, but his body and mind will not let him.",
+    "no": "A man takes medicine for one week and stops.",
+    "gap": "He was an ___ for ten years before he got help.",
+    "j": "中毒になる"
+   },
+   {
+    "e": "confront",
+    "m": "to face someone and talk about a problem directly",
+    "x": "She *confronted* her friend about the lie.",
+    "yes": "“I know you took my money. Why did you do it?”",
+    "no": "You are angry, but you smile and say nothing.",
+    "gap": "If he lied to you, you should ___ him and ask him why.",
+    "j": "立ち向かう・問い詰める"
+   },
+   {
+    "e": "dread",
+    "m": "a strong fear of something that is going to happen",
+    "x": "I felt *dread* as I waited for the bad news.",
+    "yes": "Your stomach hurts because tomorrow you must see the principal.",
+    "no": "You count the days until your birthday party.",
+    "gap": "A feeling of ___ filled him as he walked to the principal’s office.",
+    "j": "ひどく恐れる"
+   }
+  ],
+  "coming": "Jay gets up before sunrise to ask his mother what really happened to Jun. She tells him about the drug war in the Philippines.",
+  "think": "If a law hurts people in another country, do we have the right to say that it is wrong?"
+ },
+ {
+  "n": 5,
+  "t": "A Narrower Country Than Expected",
+  "p": [
+   36,
+   42
+  ],
+  "w": [
+   {
+    "e": "corruption",
+    "m": "when people with power do illegal things for money",
+    "x": "People were angry about *corruption* in the city government.",
+    "yes": "A police officer takes money and lets a criminal go.",
+    "no": "A police officer works late to help a family.",
+    "gap": "The mayor went to prison for ___ after he took money from builders.",
+    "j": "汚職"
+   },
+   {
+    "e": "obituary",
+    "m": "a short piece in a newspaper about a person who has died",
+    "x": "I read my neighbor’s *obituary* in the paper.",
+    "yes": "“Ana Cruz, 81, died on Monday. She was a teacher for forty years.”",
+    "no": "“Ana Cruz, 81, won a prize on Monday.”",
+    "gap": "The family wrote an ___ about their grandfather and his long life.",
+    "j": "死亡記事"
+   },
+   {
+    "e": "imply",
+    "m": "to say something without saying it directly",
+    "x": "He looked at his watch, *implying* that it was time to go.",
+    "yes": "“Some of us arrived on time today,” she says, and looks at you.",
+    "no": "“You were late,” she says to you.",
+    "gap": "She did not say I was lazy, but she seemed to ___ it.",
+    "j": "ほのめかす"
+   },
+   {
+    "e": "criticism",
+    "m": "words that say something is bad or wrong",
+    "x": "The new law got a lot of *criticism*.",
+    "yes": "“This plan will not work, and here is why.”",
+    "no": "“This plan is perfect.”",
+    "gap": "He got angry and could not accept any ___ of his work.",
+    "j": "批判"
+   },
+   {
+    "e": "surrender",
+    "m": "to stop fighting and give yourself up",
+    "x": "The thief came out and *surrendered* to the police.",
+    "yes": "A man puts his hands up and walks toward the police.",
+    "no": "A man runs away from the police.",
+    "gap": "The police told the men in the bank to put down their guns and ___.",
+    "j": "降伏"
+   }
+  ],
+  "coming": "Jay stays in his room and reads everything he can find about the drug war. At school, a talk with Seth goes wrong.",
+  "think": "Can a friend hurt you without wanting to? What should each person do next?"
+ },
+ {
+  "n": 6,
+  "t": "Let Me Go",
+  "p": [
+   44,
+   47
+  ],
+  "w": [
+   {
+    "e": "suspect",
+    "m": "to think that something bad is probably true",
+    "x": "I *suspect* that he is lying.",
+    "yes": "You see chocolate on his face. You think he ate your candy.",
+    "no": "You watched him eat your candy.",
+    "gap": "I have no proof, but I ___ that she took it.",
+    "j": "疑う"
+   },
+   {
+    "e": "witness",
+    "m": "a person who saw something happen",
+    "x": "The police talked to a *witness* who saw the accident.",
+    "yes": "A woman on the corner saw the two cars crash.",
+    "no": "A woman read about the crash the next day.",
+    "gap": "She was the only ___. Nobody else saw the crime.",
+    "j": "目撃者"
+   },
+   {
+    "e": "contradict",
+    "m": "to say the opposite, or to show that something is not true",
+    "x": "His story *contradicts* the video.",
+    "yes": "He says he was at home. The photo shows him at the beach.",
+    "no": "He says he was at home. His mother says so too.",
+    "gap": "The two reports ___ each other: one says noon, and one says midnight.",
+    "j": "矛盾する"
+   },
+   {
+    "e": "regret",
+    "m": "a sad feeling about something you did or did not do",
+    "x": "My biggest *regret* is that I never said sorry.",
+    "yes": "“I wish I had called her before she died.”",
+    "no": "“I’m so happy that I called her.”",
+    "gap": "His one ___ was that he never learned to play the guitar.",
+    "j": "後悔"
+   },
+   {
+    "e": "mercy",
+    "m": "kindness to someone you have the power to hurt or punish",
+    "x": "The king showed *mercy* and let the prisoner live.",
+    "yes": "You could punish him, but you forgive him.",
+    "no": "You punish him as much as you can.",
+    "gap": "The prisoner asked for ___, and the judge let him go home.",
+    "j": "慈悲"
+   }
+  ],
+  "coming": "A stranger sends Jay a message about Jun. Now Jay has to decide whom he can believe.",
+  "think": "How can you tell if a message from a stranger is true?"
+ },
+ {
+  "n": 7,
+  "t": "Grounded",
+  "p": [
+   48,
+   52
+  ],
+  "w": [
+   {
+    "e": "convinced",
+    "m": "completely sure",
+    "x": "I am *convinced* that he told the truth.",
+    "yes": "“I’m sure. Nothing will change my mind.”",
+    "no": "“Maybe. I don’t know yet.”",
+    "gap": "At first she had doubts, but now she is ___ that he is right.",
+    "j": "確信して"
+   },
+   {
+    "e": "investigate",
+    "m": "to look for facts to find out what happened",
+    "x": "Police are *investigating* the fire.",
+    "yes": "You ask questions and look for clues to learn who broke the window.",
+    "no": "You fix the broken window.",
+    "gap": "The reporter went to the city to ___ the crime.",
+    "j": "調査する"
+   },
+   {
+    "e": "mature",
+    "m": "acting like a sensible adult",
+    "x": "She is very *mature* for a twelve-year-old.",
+    "yes": "A teenager says sorry, stays calm, and fixes the problem.",
+    "no": "A teenager screams and throws his phone.",
+    "gap": "It was ___ of him to say that he was wrong.",
+    "j": "成長する・大人になる"
+   },
+   {
+    "e": "gaze",
+    "m": "to look at something for a long time",
+    "x": "We lay on the grass and *gazed* at the stars.",
+    "yes": "You look out at the sea for ten minutes.",
+    "no": "You check the time quickly.",
+    "gap": "I love to sit by the window and ___ at the snow.",
+    "j": "じっと見つめる"
+   },
+   {
+    "e": "reaction",
+    "m": "what you do or feel because of something that happened",
+    "x": "What was his *reaction* when you told him the news?",
+    "yes": "She hears the news and starts to laugh.",
+    "no": "She tells her friend some news.",
+    "gap": "I gave him the bad news and watched his face for a ___.",
+    "j": "反応"
+   }
+  ],
+  "coming": "Jay wants to go to the Philippines, but he does not tell his parents the real reason. He has to change their minds.",
+  "think": "Is it ever right to hide the truth from your parents?"
+ },
+ {
+  "n": 8,
+  "t": "Things Inside",
+  "p": [
+   54,
+   56
+  ],
+  "w": [
+   {
+    "e": "change your mind",
+    "m": "to decide something different",
+    "x": "I wanted pizza, but I *changed my mind* and got soup.",
+    "yes": "“I said yes yesterday. Today I say no.”",
+    "no": "“I said yes yesterday, and I still say yes.”",
+    "gap": "You said I could go to the party. Please don’t ___ now!"
+   },
+   {
+    "e": "keep in mind",
+    "m": "to remember something because it will be useful",
+    "x": "*Keep in mind* that the shop closes at five.",
+    "yes": "“Don’t forget: it gets cold there at night.”",
+    "no": "“Forget what I told you.”",
+    "gap": "It gets cold at night. Please ___ that you will need a coat."
+   },
+   {
+    "e": "move on",
+    "m": "to stop thinking about something sad or hard and continue your life",
+    "x": "It took her a year to *move on* after he left.",
+    "yes": "You lost the game last week. Now you are thinking about the next one.",
+    "no": "You lost the game last week, and you still talk about it all day.",
+    "gap": "He is still sad about the old days. He needs to ___."
+   },
+   {
+    "e": "can't take it anymore",
+    "m": "to feel that something is too much for you",
+    "x": "The noise went on all night. I *couldn’t take it anymore*.",
+    "yes": "“Stop! I can’t listen to this for one more minute!”",
+    "no": "“This is fine. I can wait.”",
+    "gap": "“Please say something! This silence is too much. I ___!”"
+   }
+  ],
+  "coming": "Jay’s father drives and finally starts to talk. What he says is not what Jay hopes for.",
+  "think": "Why might a parent refuse to talk about something important?"
+ },
+ {
+  "n": 9,
+  "t": "Like a Fog",
+  "p": [
+   57,
+   59
+  ],
+  "w": [
+   {
+    "e": "separate",
+    "m": "to move apart",
+    "x": "The two friends *separated* at the train station.",
+    "yes": "Two friends say goodbye and walk in different directions.",
+    "no": "Two friends walk home together.",
+    "gap": "At the corner we have to ___, because our homes are on different streets.",
+    "j": "別れる・離れる"
+   },
+   {
+    "e": "hush",
+    "m": "to become quiet, or to make someone quiet",
+    "x": "She *hushed* the baby with a soft song.",
+    "yes": "“Shh. Everyone is sleeping.”",
+    "no": "“Louder, please! I can’t hear you.”",
+    "gap": "Please ___ the children. The movie is starting.",
+    "j": "静けさ"
+   },
+   {
+    "e": "relieve",
+    "m": "to make a pain or a worry smaller",
+    "x": "This tea will *relieve* your sore throat.",
+    "yes": "You take medicine, and your headache gets better.",
+    "no": "You read all night, and your headache gets worse.",
+    "gap": "This medicine will ___ your pain.",
+    "j": "安心させる"
+   },
+   {
+    "e": "adrift",
+    "m": "lost, with no clear direction",
+    "x": "After he left school, he felt *adrift*.",
+    "yes": "You do not know where your life is going.",
+    "no": "You have a clear plan for the next ten years.",
+    "gap": "After he left school, he was ___. He had no job and no plan."
+   },
+   {
+    "e": "a knot in your stomach",
+    "m": "a tight feeling in your body because you are nervous",
+    "x": "I had *a knot in my stomach* before the exam.",
+    "yes": "You wait to go on stage, and your belly feels tight.",
+    "no": "You ate too much cake at a party.",
+    "gap": "Before a big test, you may feel ___ because you are nervous."
+   }
+  ],
+  "coming": "Jay packs, says goodbye, and gets on a plane alone. He also has a strange dream about Jun.",
+  "think": "Would you travel across the world alone to find the truth about someone you loved?"
+ },
+ {
+  "n": 10,
+  "t": "The Strength of My Conviction",
+  "p": [
+   60,
+   64
+  ],
+  "w": [
+   {
+    "e": "burial",
+    "m": "the act of putting a dead person in the ground",
+    "x": "The whole village came to the *burial*.",
+    "yes": "A family stands around a grave and says goodbye.",
+    "no": "A family visits a new baby in the hospital.",
+    "gap": "After the church service, the ___ took place under a big tree.",
+    "j": "埋葬"
+   },
+   {
+    "e": "decent",
+    "m": "good, honest, and kind enough",
+    "x": "He is a *decent* man. He always pays people fairly.",
+    "yes": "He finds a wallet and gives it back.",
+    "no": "He finds a wallet and keeps the money.",
+    "gap": "She was poor, but she was ___ and never cheated anyone.",
+    "j": "まあまあの・きちんとした"
+   },
+   {
+    "e": "hollow",
+    "m": "empty inside",
+    "x": "The tree was *hollow*, and an owl lived in it.",
+    "yes": "You knock on the wall, and there is only air behind it.",
+    "no": "You knock on the wall, and it is solid stone.",
+    "gap": "The chocolate egg was ___, so there was not much to eat.",
+    "j": "こけた"
+   },
+   {
+    "e": "panic",
+    "m": "a sudden strong fear that stops you from thinking clearly",
+    "x": "I felt *panic* when I could not find my little sister.",
+    "yes": "The lights go out, and people scream and run.",
+    "no": "The lights go out, and people calmly light candles.",
+    "gap": "There was ___ when someone shouted “Fire!”",
+    "j": "パニックになる"
+   },
+   {
+    "e": "optimistic",
+    "m": "believing that good things will happen",
+    "x": "She is *optimistic* about her new school.",
+    "yes": "“I think it will all work out.”",
+    "no": "“This will go badly. It always does.”",
+    "gap": "He failed twice, but he is still ___ that he will pass.",
+    "j": "楽観的な"
+   }
+  ],
+  "coming": "On the long flight, Jay reads one of Jun’s letters. He asks himself what his powerful uncle knows.",
+  "think": "Jun asks why people walk past someone who needs help. What would you say to him?"
+ },
+ {
+  "n": 11,
+  "t": "A New Silence Arrives",
+  "p": [
+   65,
+   73
+  ],
+  "w": [
+   {
+    "e": "abrupt",
+    "m": "sudden and a little rude or surprising",
+    "x": "The meeting came to an *abrupt* end.",
+    "yes": "He stops talking in the middle of a sentence and leaves.",
+    "no": "He says a long, warm goodbye.",
+    "gap": "The bus made an ___ stop, and we all fell forward.",
+    "j": "突然の"
+   },
+   {
+    "e": "startle",
+    "m": "to surprise someone and make them jump a little",
+    "x": "The loud bang *startled* the baby.",
+    "yes": "You walk up quietly, say “Hi,” and your friend jumps.",
+    "no": "You wave to your friend from far away.",
+    "gap": "Don’t shout like that. You will ___ the horse.",
+    "j": "驚かせる"
+   },
+   {
+    "e": "linger",
+    "m": "to stay longer than you need to",
+    "x": "The smell of smoke *lingered* in the room.",
+    "yes": "The party is over, but a few people stay and talk by the door.",
+    "no": "The party is over, and everyone goes home at once.",
+    "gap": "The shop is closing, so please do not ___.",
+    "j": "なかなか消えない"
+   },
+   {
+    "e": "chaotic",
+    "m": "with no order; wild and confusing",
+    "x": "The airport was *chaotic* during the storm.",
+    "yes": "Cars go in every direction, and people shout.",
+    "no": "Cars wait in a line at a red light.",
+    "gap": "With forty small children and no teacher, the room was ___.",
+    "j": "混沌とした"
+   },
+   {
+    "e": "plea",
+    "m": "a serious, emotional request",
+    "x": "The mother made a *plea* on TV for her son to come home.",
+    "yes": "“Please help us! We have nothing to eat!”",
+    "no": "“Would you like tea or coffee?”",
+    "gap": "He ignored her ___ for help and walked away.",
+    "j": "嘆願"
+   }
+  ],
+  "coming": "Jay lands in Manila, and his aunt and cousins meet him at the airport. Nobody says Jun’s name.",
+  "think": "What does it mean when a whole family avoids one subject?"
+ },
+ {
+  "n": 12,
+  "t": "Some Small Rebellion",
+  "p": [
+   74,
+   81
+  ],
+  "w": [
+   {
+    "e": "invisible",
+    "m": "not able to be seen, or not noticed",
+    "x": "He sat alone at lunch and felt *invisible*.",
+    "yes": "People walk past the cleaner and never say hello.",
+    "no": "People turn around to look at the famous singer.",
+    "gap": "Air is all around us, but it is ___.",
+    "j": "目に見えない"
+   },
+   {
+    "e": "pointless",
+    "m": "with no purpose; not worth doing",
+    "x": "It is *pointless* to argue with him. He never listens.",
+    "yes": "You clean the path while the snow is still falling hard.",
+    "no": "You clean the path after the snow stops.",
+    "gap": "The shop is closed, so it is ___ to go there now.",
+    "j": "無意味な"
+   },
+   {
+    "e": "rebellion",
+    "m": "a fight against people who have power or make the rules",
+    "x": "Cutting her hair was a small act of *rebellion*.",
+    "yes": "Students refuse to follow a rule that they think is unfair.",
+    "no": "Students follow every rule.",
+    "gap": "The people started a ___ against the cruel king.",
+    "j": "反抗"
+   },
+   {
+    "e": "denial",
+    "m": "when you say that something is not true",
+    "x": "His *denial* did not sound honest.",
+    "yes": "“No! I never took the money.”",
+    "no": "“Yes, I took the money.”",
+    "gap": "Everyone knew he had done it, but his answer was a clear ___.",
+    "j": "否認・現実逃避"
+   },
+   {
+    "e": "abuse",
+    "m": "cruel treatment that hurts someone",
+    "x": "The dog had suffered *abuse* and was afraid of people.",
+    "yes": "A man hits his horse every day.",
+    "no": "A man brushes his horse every day.",
+    "gap": "The police took the child away from the home because of ___.",
+    "j": "乱用する"
+   }
+  ],
+  "coming": "Jay sees his uncle’s big, strange house and its many rules. He looks for any sign that Jun lived there.",
+  "think": "Can something small, like one question at dinner, be a kind of rebellion?"
+ },
+ {
+  "n": 13,
+  "t": "Every Single Surviving Word",
+  "p": [
+   82,
+   88
+  ],
+  "w": [
+   {
+    "e": "dismiss",
+    "m": "to say that an idea is not important and not think about it",
+    "x": "She *dismissed* my idea with a wave of her hand.",
+    "yes": "“That’s silly. Next question.”",
+    "no": "“That’s interesting. Tell me more.”",
+    "gap": "Don’t ___ her idea before you hear all of it.",
+    "j": "解散させる"
+   },
+   {
+    "e": "betray",
+    "m": "to hurt someone who trusts you",
+    "x": "He *betrayed* his best friend by telling her secret.",
+    "yes": "You promise to keep a secret. Then you tell everyone.",
+    "no": "You promise to keep a secret, and you keep it.",
+    "gap": "I trust you. Please do not ___ me.",
+    "j": "裏切る"
+   },
+   {
+    "e": "constant",
+    "m": "happening all the time",
+    "x": "The *constant* noise of the traffic kept me awake.",
+    "yes": "The sound of the fan never stops, day or night.",
+    "no": "The bell rings once a day.",
+    "gap": "He needs ___ care, so a nurse stays with him day and night.",
+    "j": "絶え間ない"
+   },
+   {
+    "e": "loneliness",
+    "m": "the sad feeling of having no one to be with",
+    "x": "Letters helped with his *loneliness* in the new country.",
+    "yes": "You are in a room full of people, but no one talks to you.",
+    "no": "You are happy to read alone for an hour.",
+    "gap": "After her friends moved away, she felt great ___.",
+    "j": "孤独"
+   },
+   {
+    "e": "compel",
+    "m": "to force someone to do something",
+    "x": "The law *compels* children to go to school.",
+    "yes": "You have no choice. You must do it.",
+    "no": "You can do it if you like.",
+    "gap": "They cannot ___ you to sign the paper if you say no.",
+    "j": "強いる"
+   }
+  ],
+  "coming": "Jay eats dinner with his uncle for the first time. He wants to ask about Jun, but it is not easy.",
+  "think": "Jay’s uncle says that your first language is part of who you are. Do you agree?"
+ },
+ {
+  "n": 14,
+  "t": "Not an Answer to the Question",
+  "p": [
+   90,
+   97
+  ],
+  "w": [
+   {
+    "e": "hesitation",
+    "m": "a short stop before you do or say something because you are not sure",
+    "x": "She answered “Yes!” without any *hesitation*.",
+    "yes": "“Do I want to go? Um… well…”",
+    "no": "“Do I want to go? Yes!”",
+    "gap": "After a moment of ___, he opened the door.",
+    "j": "ためらい"
+   },
+   {
+    "e": "rebel",
+    "m": "a person who fights against rules or power",
+    "x": "In our family, my aunt was the *rebel*.",
+    "yes": "She breaks every rule at her strict school.",
+    "no": "She follows every rule at her strict school.",
+    "gap": "He was a ___ who never did what he was told.",
+    "j": "反逆者"
+   },
+   {
+    "e": "trace",
+    "m": "a small sign that something was there",
+    "x": "The thief left without a *trace*.",
+    "yes": "There is one drop of paint on the floor.",
+    "no": "The floor is covered with paint.",
+    "gap": "We looked for him everywhere, but there was no ___ of him.",
+    "j": "なぞる"
+   },
+   {
+    "e": "scramble",
+    "m": "to move or do something fast and in a messy way",
+    "x": "We *scrambled* to clean the house before our guests came.",
+    "yes": "You hear footsteps and quickly push everything back into the drawer.",
+    "no": "You slowly put each thing back in its place.",
+    "gap": "When the bell rings early, students ___ to finish the last question.",
+    "j": "急いで動く"
+   },
+   {
+    "e": "recognition",
+    "m": "when you know someone or something because you have seen it before",
+    "x": "There was no *recognition* in her eyes when she saw me.",
+    "yes": "“Wait, I know you! We met last year.”",
+    "no": "“Hello. What is your name?”",
+    "gap": "He smiled in ___ when he saw his old teacher.",
+    "j": "見覚え"
+   }
+  ],
+  "coming": "Jun’s letters are missing from Jay’s bag. Jay starts to look around his uncle’s house.",
+  "think": "Is it wrong to search someone’s room if you think that they took something from you?"
+ },
+ {
+  "n": 15,
+  "t": "Lead the Way",
+  "p": [
+   98,
+   103
+  ],
+  "w": [
+   {
+    "e": "bustling",
+    "m": "full of busy people",
+    "x": "We walked through the *bustling* market.",
+    "yes": "Hundreds of people are shopping, selling, and talking.",
+    "no": "One man is sweeping an empty street.",
+    "gap": "The ___ street was full of shoppers and noise.",
+    "j": "賑やかな"
+   },
+   {
+    "e": "desperately",
+    "m": "very much, because you need it badly",
+    "x": "He *desperately* wanted a glass of water.",
+    "yes": "After two days with no food, you need to eat.",
+    "no": "After lunch, you might like a cookie.",
+    "gap": "She ___ needed money to pay for the medicine.",
+    "j": "必死に"
+   },
+   {
+    "e": "offense",
+    "m": "a hurt or angry feeling because of someone’s words or acts",
+    "x": "I hope you didn’t take *offense* at my joke.",
+    "yes": "“That was rude. You hurt my feelings.”",
+    "no": "“That was kind. Thank you.”",
+    "gap": "No ___, but I don’t think that hat looks good on you.",
+    "j": "気分を害すること"
+   },
+   {
+    "e": "sensitive",
+    "m": "easily hurt or upset",
+    "x": "He is *sensitive* about his height, so don’t joke about it.",
+    "yes": "One small joke makes her cry.",
+    "no": "Jokes never bother her.",
+    "gap": "Be gentle with her. She is very ___.",
+    "j": "繊細な・気配りのある"
+   },
+   {
+    "e": "initial",
+    "m": "happening at the beginning; first",
+    "x": "My *initial* idea was wrong, so I changed it.",
+    "yes": "At first you do not like her. Later you become friends.",
+    "no": "You never change your mind about her.",
+    "gap": "His ___ feeling was fear, but later he enjoyed it.",
+    "j": "最初の"
+   }
+  ],
+  "coming": "Jay goes into the city with Grace. She is different when her father is not there.",
+  "think": "Do you act differently with your friends and with your family? Why?"
+ },
+ {
+  "n": 16,
+  "t": "You Can Hold on to Me if You Need To",
+  "p": [
+   104,
+   113
+  ],
+  "w": [
+   {
+    "e": "assumption",
+    "m": "something you believe is true without checking",
+    "x": "You made an *assumption* that I like sports because I’m tall.",
+    "yes": "He sees a boy with glasses and thinks, “He must be good at math.”",
+    "no": "He asks the boy, “Are you good at math?”",
+    "gap": "Don’t make an ___ about her. Ask her first.",
+    "j": "思い込み"
+   },
+   {
+    "e": "stereotype",
+    "m": "a simple idea about a whole group of people that is not fair or true for everyone",
+    "x": "“All Asian students are good at math” is a *stereotype*.",
+    "yes": "“People from that country are all lazy.”",
+    "no": "“My neighbor was lazy today.”",
+    "gap": "The movie shows the old ___ that all teenagers are lazy.",
+    "j": "固定観念"
+   },
+   {
+    "e": "confess",
+    "m": "to tell the truth about something you did or feel, often something you hid",
+    "x": "He *confessed* that he had broken the window.",
+    "yes": "“OK, it’s true. It was me.”",
+    "no": "“It wasn’t me. I was at home.”",
+    "gap": "I have to ___ that I ate the last piece of cake.",
+    "j": "告白する"
+   },
+   {
+    "e": "exaggerate",
+    "m": "to say that something is bigger, better, or worse than it really is",
+    "x": "He *exaggerates*. The fish was not two meters long!",
+    "yes": "“I’ve told you a million times!”",
+    "no": "“I’ve told you twice.”",
+    "gap": "Don’t ___. You waited five minutes, not five hours.",
+    "j": "誇張する"
+   },
+   {
+    "e": "sacrifice",
+    "m": "to give up something important to help someone or something",
+    "x": "His parents *sacrificed* a lot to send him to school.",
+    "yes": "A mother skips meals so that her children can eat.",
+    "no": "A mother cooks dinner for her family.",
+    "gap": "Many parents ___ their own dreams for their children.",
+    "j": "犠牲"
+   }
+  ],
+  "coming": "Jay spends the afternoon with Mia, who wants to be a journalist. For the first time, he can talk about Jun.",
+  "think": "Mia tells Jay to find his own path. When is that easy to say, and hard to do?"
+ },
+ {
+  "n": 17,
+  "t": "All That It Means",
+  "p": [
+   115,
+   115
+  ],
+  "w": [
+   {
+    "e": "blissful",
+    "m": "very, very happy and peaceful",
+    "x": "We spent a *blissful* day at the beach.",
+    "yes": "You float in warm water with no worries.",
+    "no": "You sit in traffic for two hours.",
+    "gap": "After weeks of work, one ___ day of rest was all I wanted.",
+    "j": "至福の"
+   },
+   {
+    "e": "break out laughing",
+    "m": "to start laughing suddenly",
+    "x": "We looked at each other and *broke out laughing*.",
+    "yes": "The room is silent. Then everyone laughs at the same moment.",
+    "no": "People smile politely.",
+    "gap": "Every time he tells that joke, we all ___."
+   },
+   {
+    "e": "make fun of",
+    "m": "to laugh at someone in an unkind way or as a joke",
+    "x": "They *made fun of* his new haircut.",
+    "yes": "“Look at his funny shoes! Ha ha!”",
+    "no": "“I like your shoes.”",
+    "gap": "Don’t ___ him because of his accent."
+   },
+   {
+    "e": "put up walls",
+    "m": "to stop people from getting close to you or knowing how you feel",
+    "x": "When he is sad, he *puts up walls*.",
+    "yes": "Your friend is hurt, but says “I’m fine” and turns away.",
+    "no": "Your friend is hurt, and tells you everything.",
+    "gap": "She is afraid of being hurt, so she tends to ___ when people get close."
+   },
+   {
+    "e": "go separate ways",
+    "m": "to leave each other and go in different directions",
+    "x": "After high school, the friends *went their separate ways*.",
+    "yes": "One friend goes north, and the other goes south.",
+    "no": "Two friends move into the same house.",
+    "gap": "After high school, many friends ___."
+   }
+  ],
+  "coming": "This chapter is only one page. The happy afternoon ends, and each person goes home.",
+  "think": "Why might someone be open with you one minute and closed the next?"
+ },
+ {
+  "n": 18,
+  "t": "A Visit",
+  "p": [
+   117,
+   119
+  ],
+  "w": [
+   {
+    "e": "conscience",
+    "m": "the voice inside you that tells you what is right and wrong",
+    "x": "My *conscience* told me to give the money back.",
+    "yes": "You can’t sleep because you know you did something wrong.",
+    "no": "You can’t sleep because the room is hot.",
+    "gap": "He told the truth at last because of his guilty ___.",
+    "j": "良心"
+   },
+   {
+    "e": "deliberate",
+    "m": "done on purpose",
+    "x": "It wasn’t an accident. It was *deliberate*.",
+    "yes": "He looks at you and drops your phone on the floor.",
+    "no": "The phone falls out of his pocket.",
+    "gap": "This was a ___ lie. He knew the truth.",
+    "j": "意図的な"
+   },
+   {
+    "e": "struggle",
+    "m": "to try hard to do something difficult",
+    "x": "She *struggled* to carry the heavy box.",
+    "yes": "You push and pull, but the door will not open.",
+    "no": "You open the door with one finger.",
+    "gap": "Many students ___ with long books in a new language.",
+    "j": "苦労する"
+   },
+   {
+    "e": "furiously",
+    "m": "with a lot of anger, or with a lot of energy",
+    "x": "He was typing *furiously* to finish on time.",
+    "yes": "She writes so fast and hard that her pencil breaks.",
+    "no": "She writes slowly and stops to think.",
+    "gap": "“Get out!” he shouted ___.",
+    "j": "激しく"
+   },
+   {
+    "e": "unyielding",
+    "m": "not willing to change or give up",
+    "x": "Her father was *unyielding*: the answer was no.",
+    "yes": "You ask ten times. The answer is always no.",
+    "no": "You ask two times. Then he says, “OK.”",
+    "gap": "We begged, but the ___ guard would not open the gate.",
+    "j": "屈しない"
+   }
+  ],
+  "coming": "Jay and Grace must explain where they were all day. Later, Jay wonders if his uncle believes them.",
+  "think": "Is it harder to tell a lie or to keep a lie going?"
+ },
+ {
+  "n": 19,
+  "t": "The Word of God",
+  "p": [
+   122,
+   123
+  ],
+  "w": [
+   {
+    "e": "despise",
+    "m": "to hate someone or something very much",
+    "x": "She *despises* people who hurt animals.",
+    "yes": "You cannot stay in the same room with him.",
+    "no": "You think he is a little boring.",
+    "gap": "I do not just dislike lies. I ___ them.",
+    "j": "軽蔑する"
+   },
+   {
+    "e": "impose",
+    "m": "to make people accept a rule or an idea that they did not choose",
+    "x": "The school *imposed* a new rule about phones.",
+    "yes": "“You will all believe what I believe.”",
+    "no": "“What do you believe?”",
+    "gap": "You can tell me your opinion, but do not ___ it on me.",
+    "j": "威圧的な（imposing）"
+   },
+   {
+    "e": "disapproval",
+    "m": "the feeling that something is wrong or bad",
+    "x": "She shook her head in *disapproval*.",
+    "yes": "Your father looks at your torn jeans and frowns.",
+    "no": "Your father looks at your drawing and smiles.",
+    "gap": "He did not say a word, but his frown showed his ___.",
+    "j": "不賛成"
+   },
+   {
+    "e": "corrupt",
+    "m": "using power in a dishonest way, often for money",
+    "x": "The *corrupt* judge took money from the company.",
+    "yes": "A mayor gives jobs only to people who pay him.",
+    "no": "A mayor makes an honest mistake.",
+    "gap": "The ___ officer let the men go because they paid him.",
+    "j": "腐敗した"
+   },
+   {
+    "e": "openly",
+    "m": "without hiding anything",
+    "x": "They talk *openly* about their problems.",
+    "yes": "She tells everyone how she feels.",
+    "no": "She tells only her diary how she feels.",
+    "gap": "Nobody was afraid, so people could speak ___ about the government.",
+    "j": "公然と"
+   }
+  ],
+  "coming": "The family goes to church, and Jay remembers what Jun thought about religion. Then a message from Mia arrives.",
+  "think": "Can you question something and still respect it?"
+ },
+ {
+  "n": 20,
+  "t": "That Last Part Aloud",
+  "p": [
+   126,
+   136
+  ],
+  "w": [
+   {
+    "e": "dictator",
+    "m": "a leader with total power, who was not freely chosen and does not allow people to disagree",
+    "x": "The *dictator* closed the newspapers and put his critics in prison.",
+    "yes": "One man makes every law, and no one can vote him out.",
+    "no": "A president loses a vote and leaves.",
+    "gap": "The ___ ruled for twenty years and never allowed a free vote.",
+    "j": "独裁者"
+   },
+   {
+    "e": "brutal",
+    "m": "very violent or cruel",
+    "x": "It was a *brutal* attack.",
+    "yes": "Soldiers beat people who have no weapons.",
+    "no": "Soldiers bring food to a village.",
+    "gap": "The ___ killing shocked the whole country.",
+    "j": "残酷な"
+   },
+   {
+    "e": "conceal",
+    "m": "to hide something",
+    "x": "He *concealed* the letter under his pillow.",
+    "yes": "She covers the mark on her arm with a long sleeve.",
+    "no": "She shows everyone the mark on her arm.",
+    "gap": "He wore a hat to ___ his new haircut.",
+    "j": "隠す"
+   },
+   {
+    "e": "condemn",
+    "m": "to say strongly that something is very wrong",
+    "x": "World leaders *condemned* the attack.",
+    "yes": "“This is wrong, and it must stop now!”",
+    "no": "“I’m not sure what I think.”",
+    "gap": "All good people should ___ this terrible crime.",
+    "j": "非難する"
+   },
+   {
+    "e": "ignorance",
+    "m": "when someone does not know about something",
+    "x": "His question showed his *ignorance* of our history.",
+    "yes": "He talks about a country, but he knows nothing about it.",
+    "no": "He talks about a country where he lived for twenty years.",
+    "gap": "I felt ashamed of my ___ when I could not answer one question about my own country.",
+    "j": "無知"
+   }
+  ],
+  "coming": "Jay’s uncle takes the family to see important places in Manila. Then Jay finally asks him about Jun.",
+  "think": "Jay’s uncle praises a leader whom many people call a dictator. Why might people remember the same leader so differently?"
+ },
+ {
+  "n": 21,
+  "t": "A Complete Waste",
+  "p": [
+   137,
+   138
+  ],
+  "w": [
+   {
+    "e": "blur",
+    "m": "something you cannot see or remember clearly",
+    "x": "The first week at my new school was a *blur*.",
+    "yes": "The train goes so fast that you cannot see the faces inside.",
+    "no": "You look at a sharp, clear photo.",
+    "gap": "Without my glasses, everything is a ___.",
+    "j": "ぼやける"
+   },
+   {
+    "e": "kick yourself",
+    "m": "to be angry with yourself because you made a mistake",
+    "x": "I could *kick myself* for forgetting her birthday.",
+    "yes": "“Why didn’t I ask her? I’m so stupid!”",
+    "no": "“Why didn’t she ask me? She is so rude!”",
+    "gap": "If you do not buy the ticket now, you will ___ later."
+   },
+   {
+    "e": "a complete waste",
+    "m": "something that used time or money for no good result",
+    "x": "The movie was *a complete waste* of two hours.",
+    "yes": "You wait all day, and nothing happens.",
+    "no": "You wait all day, and then you meet your hero.",
+    "gap": "The course taught me nothing. It was ___ of money."
+   },
+   {
+    "e": "make your stomach turn",
+    "m": "to make you feel sick or disgusted",
+    "x": "The smell *made my stomach turn*.",
+    "yes": "You see old meat with insects on it.",
+    "no": "You smell fresh bread.",
+    "gap": "The photos of the attack will ___."
+   },
+   {
+    "e": "meet up",
+    "m": "to come together with someone, usually as a plan",
+    "x": "Let’s *meet up* at the park at four.",
+    "yes": "“See you at the café at six!”",
+    "no": "“I’ll stay home alone tonight.”",
+    "gap": "Do you want to ___ after school and study together?"
+   }
+  ],
+  "coming": "Jay leaves his uncle’s house and thinks about his choices. He is afraid that the trip was for nothing.",
+  "think": "Jay is angry with himself for staying quiet. When is staying quiet a mistake?"
+ },
+ {
+  "n": 22,
+  "t": "Fail Him in Death",
+  "p": [
+   139,
+   146
+  ],
+  "w": [
+   {
+    "e": "unjustly",
+    "m": "in a way that is not fair or right",
+    "x": "He was *unjustly* sent to prison for a crime he did not do.",
+    "yes": "The wrong man is punished.",
+    "no": "The thief is punished.",
+    "gap": "She was ___ blamed for her brother’s mistake.",
+    "j": "不当に"
+   },
+   {
+    "e": "unwilling",
+    "m": "not wanting to do something",
+    "x": "He was *unwilling* to talk about it.",
+    "yes": "“No. I won’t do it.”",
+    "no": "“Sure. I’ll do it.”",
+    "gap": "She was ___ to lend me money because I never paid her back.",
+    "j": "気が進まない"
+   },
+   {
+    "e": "restless",
+    "m": "not able to stay still or relax",
+    "x": "I felt *restless* and could not sleep.",
+    "yes": "You sit down, stand up, and walk around the room again and again.",
+    "no": "You lie on the sofa and fall asleep.",
+    "gap": "After three hours in the car, the children became ___.",
+    "j": "落ち着かない"
+   },
+   {
+    "e": "privately",
+    "m": "when other people cannot hear or see",
+    "x": "Can I talk to you *privately*?",
+    "yes": "You close the door so that only your friend can hear.",
+    "no": "You speak in front of the whole class.",
+    "gap": "He told me ___, because he did not want the others to know.",
+    "j": "個人で・内密に"
+   },
+   {
+    "e": "intimate",
+    "m": "very close and personal",
+    "x": "They shared *intimate* thoughts in their letters.",
+    "yes": "You tell your best friend your deepest feelings.",
+    "no": "You tell a stranger the time.",
+    "gap": "It was a small, ___ dinner with only her closest friends.",
+    "j": "親密な"
+   }
+  ],
+  "coming": "Jay stays with his aunts, Tita Chato and Tita Ines. They knew more about Jun than Jay expected.",
+  "think": "Tita Chato says that asking for justice could put the family in danger. What would you do?"
+ },
+ {
+  "n": 23,
+  "t": "This Poem Is a Typhoon",
+  "p": [
+   147,
+   151
+  ],
+  "w": [
+   {
+    "e": "genuinely",
+    "m": "really and truly",
+    "x": "She was *genuinely* happy for me.",
+    "yes": "His smile is real. You can see it in his eyes.",
+    "no": "He smiles, but he is only acting.",
+    "gap": "I thought he was joking, but he was ___ sorry.",
+    "j": "心から"
+   },
+   {
+    "e": "distraction",
+    "m": "something that takes your attention away",
+    "x": "My phone is a big *distraction* when I study.",
+    "yes": "You try to read, but the TV is on.",
+    "no": "You read in a silent library.",
+    "gap": "I need quiet to work. Music is a ___.",
+    "j": "気を散らすもの"
+   },
+   {
+    "e": "implication",
+    "m": "something that is suggested but not said directly",
+    "x": "The *implication* of his question was that I had lied.",
+    "yes": "“Did you really write this yourself?” (He thinks you copied it.)",
+    "no": "“What time is it?” (He wants to know the time.)",
+    "gap": "She never said I was wrong, but that was the clear ___.",
+    "j": "含意"
+   },
+   {
+    "e": "wide awake",
+    "m": "completely awake",
+    "x": "It was 3 a.m., and I was *wide awake*.",
+    "yes": "It is late, but your eyes are open and your mind is busy.",
+    "no": "You can hardly keep your eyes open.",
+    "gap": "I drank coffee at midnight, and now I am ___."
+   },
+   {
+    "e": "worn-out",
+    "m": "very tired",
+    "x": "We were a group of *worn-out* travelers after the long trip.",
+    "yes": "You worked for twelve hours and need to lie down.",
+    "no": "You just woke up full of energy.",
+    "gap": "The ___ workers fell asleep on the bus."
+   }
+  ],
+  "coming": "Jay looks at the books that Jun left behind. One poem keeps him awake.",
+  "think": "Can a poem or a song hit you like a storm? Think of one that did."
+ },
+ {
+  "n": 24,
+  "t": "Let’s Do It",
+  "p": [
+   152,
+   157
+  ],
+  "w": [
+   {
+    "e": "downcast",
+    "m": "sad and without hope",
+    "x": "He looked *downcast* after the game.",
+    "yes": "She looks at the floor and does not smile.",
+    "no": "She jumps up and cheers.",
+    "gap": "He walked home slowly with a ___ face and looked at the ground.",
+    "j": "うつむいた"
+   },
+   {
+    "e": "impractical",
+    "m": "not sensible or useful in real life",
+    "x": "High heels are *impractical* for hiking.",
+    "yes": "You wear a white dress to paint the house.",
+    "no": "You wear old clothes to paint the house.",
+    "gap": "A sports car is ___ for a family with five children.",
+    "j": "非実用的な"
+   },
+   {
+    "e": "modest",
+    "m": "not talking too much about how good you are",
+    "x": "He is *modest* about his prizes.",
+    "yes": "“Thanks, but my team did most of the work.”",
+    "no": "“I know. I’m the best.”",
+    "gap": "She won three gold medals, but she is very ___ and never talks about them.",
+    "j": "質素な"
+   },
+   {
+    "e": "upset",
+    "m": "sad, worried, or angry",
+    "x": "She was *upset* because her friend forgot her.",
+    "yes": "A boy cries because his dog is lost.",
+    "no": "A boy laughs at a cartoon.",
+    "gap": "Please don’t be ___ with me. I didn’t mean to break your cup.",
+    "j": "動揺させる"
+   },
+   {
+    "e": "rock the boat",
+    "m": "to cause trouble when things are calm",
+    "x": "Everyone is happy now, so don’t *rock the boat*.",
+    "yes": "Everyone agrees, but you start an argument.",
+    "no": "Everyone agrees, and you agree too.",
+    "gap": "My father told me to be quiet and not to ___ at the family dinner."
+   }
+  ],
+  "coming": "Mia comes to visit, and she has found a new clue. Now they have a place to look.",
+  "think": "Is it sometimes better to leave the past alone?"
+ },
+ {
+  "n": 25,
+  "t": "The Wide Eyes of the Lost",
+  "p": [
+   158,
+   165
+  ],
+  "w": [
+   {
+    "e": "collapse",
+    "m": "to fall down suddenly",
+    "x": "The old bridge *collapsed* in the storm.",
+    "yes": "The roof falls in under heavy snow.",
+    "no": "The roof leaks a little.",
+    "gap": "If the wind gets stronger, the small house may ___.",
+    "j": "崩れる"
+   },
+   {
+    "e": "comprehend",
+    "m": "to understand something fully",
+    "x": "I could not *comprehend* how big the city was.",
+    "yes": "“Now I see what you mean!”",
+    "no": "“I heard you, but I don’t get it.”",
+    "gap": "The idea was so strange that I could not ___ it.",
+    "j": "理解する"
+   },
+   {
+    "e": "compassionate",
+    "m": "caring about people who suffer and wanting to help",
+    "x": "A *compassionate* nurse held his hand all night.",
+    "yes": "She sits with a lonely old man and listens.",
+    "no": "She laughs at a lonely old man.",
+    "gap": "He is a ___ man who gives his free time to sick children.",
+    "j": "思いやりのある"
+   },
+   {
+    "e": "mournful",
+    "m": "very sad",
+    "x": "The dog gave a long, *mournful* cry.",
+    "yes": "Slow, sad music plays at a funeral.",
+    "no": "Fast, happy music plays at a wedding.",
+    "gap": "She sang a ___ song about a lost love.",
+    "j": "悲しげな"
+   },
+   {
+    "e": "coincidence",
+    "m": "when two things happen together by chance",
+    "x": "What a *coincidence*! We have the same birthday.",
+    "yes": "You meet your neighbor by chance in another country.",
+    "no": "You meet your neighbor because you made a plan.",
+    "gap": "We did not plan to wear the same shirt. It was a ___.",
+    "j": "偶然"
+   }
+  ],
+  "coming": "Jay and Mia meet a professor who can guide them. He takes them into a very poor part of Manila.",
+  "think": "What is the difference between looking at poor people and really seeing them?"
+ },
+ {
+  "n": 26,
+  "t": "A Universe Where People Do Not Die for Doing What Is Right",
+  "p": [
+   166,
+   175
+  ],
+  "w": [
+   {
+    "e": "burden",
+    "m": "something heavy or hard that you have to carry",
+    "x": "She did not want to be a *burden* to her children.",
+    "yes": "“I don’t want to give you more problems.”",
+    "no": "“I brought you a present.”",
+    "gap": "Paying for everything alone was a heavy ___ for him.",
+    "j": "負担をかける"
+   },
+   {
+    "e": "instinct",
+    "m": "something you feel or do at once, without thinking",
+    "x": "My first *instinct* was to run.",
+    "yes": "A ball flies at your face, and you close your eyes.",
+    "no": "You think for a week and then decide.",
+    "gap": "A mother bird protects her eggs by ___.",
+    "j": "本能、直感"
+   },
+   {
+    "e": "suppress",
+    "m": "to stop yourself from showing a feeling",
+    "x": "I tried to *suppress* a laugh in class.",
+    "yes": "You are angry, but you push the feeling down and stay calm.",
+    "no": "You are angry, and you shout.",
+    "gap": "He could not ___ his tears, and he began to cry.",
+    "j": "（感情を）抑える"
+   },
+   {
+    "e": "embrace",
+    "m": "to hold someone in your arms",
+    "x": "They *embraced* at the airport.",
+    "yes": "Two sisters hug for a long time.",
+    "no": "Two men shake hands.",
+    "gap": "She ran to ___ her son when he got off the plane.",
+    "j": "抱きしめる"
+   },
+   {
+    "e": "wage",
+    "m": "money you get for your work, often by the hour or day",
+    "x": "He earns a low *wage* at the factory.",
+    "yes": "A cleaner gets a small amount of money for each day of work.",
+    "no": "A child gets money for her birthday.",
+    "gap": "After ten hours of work, his daily ___ was only enough to buy dinner.",
+    "j": "賃金"
+   }
+  ],
+  "coming": "Jay and Mia meet someone who knew Jun well. She has a painful story, and Mia tells Jay how to listen.",
+  "think": "When someone tells you about something terrible, what is the best way to listen?"
+ },
+ {
+  "n": 27,
+  "t": "Everyone Loses Their Shit",
+  "p": [
+   177,
+   181
+  ],
+  "w": [
+   {
+    "e": "infectious",
+    "m": "spreading quickly from person to person",
+    "x": "Her laugh is *infectious*. Soon we were all laughing.",
+    "yes": "One person starts to laugh, and then the whole room laughs.",
+    "no": "One person tells a joke, and nobody laughs.",
+    "gap": "His joy was ___, and soon everyone was dancing.",
+    "j": "うつりやすい、伝染する"
+   },
+   {
+    "e": "passionate",
+    "m": "with very strong feeling",
+    "x": "She gave a *passionate* speech about freedom.",
+    "yes": "He sings with his eyes closed and his whole heart.",
+    "no": "He sings quietly and looks at the clock.",
+    "gap": "He is ___ about music. He talks about it all day.",
+    "j": "情熱的な"
+   },
+   {
+    "e": "insufficient",
+    "m": "not enough",
+    "x": "There was *insufficient* food for all the guests.",
+    "yes": "You have five dollars. The ticket costs ten.",
+    "no": "You have ten dollars. The ticket costs five.",
+    "gap": "Three hours of sleep is ___. You need more.",
+    "j": "不十分な"
+   },
+   {
+    "e": "addiction",
+    "m": "when you cannot stop using something, even if it hurts you",
+    "x": "He got help for his *addiction* to drugs.",
+    "yes": "She wants to quit smoking, but she cannot.",
+    "no": "She drinks one cup of tea and stops.",
+    "gap": "His ___ to gambling cost him his house.",
+    "j": "依存（症）"
+   },
+   {
+    "e": "play it cool",
+    "m": "to act calm, as if something is normal for you",
+    "x": "I was nervous, but I *played it cool*.",
+    "yes": "You meet a famous singer and just say, “Hey.”",
+    "no": "You meet a famous singer and scream.",
+    "gap": "Don’t look so excited. Just ___."
+   }
+  ],
+  "coming": "Jay is quiet and worried, so his aunts plan a party with karaoke. The night does not go the way he expects.",
+  "think": "Is it OK to have fun when you are sad about someone who died?"
+ },
+ {
+  "n": 28,
+  "t": "To Flood",
+  "p": [
+   182,
+   186
+  ],
+  "w": [
+   {
+    "e": "racist",
+    "m": "treating people badly because of their race",
+    "x": "The *racist* joke made everyone uncomfortable.",
+    "yes": "A shop owner will not serve people with dark skin.",
+    "no": "A shop owner will not serve people without shoes.",
+    "gap": "He was angry about the ___ words on the wall.",
+    "j": "人種差別的な"
+   },
+   {
+    "e": "serene",
+    "m": "calm and peaceful",
+    "x": "The lake was *serene* in the early morning.",
+    "yes": "A quiet beach with no wind and no people.",
+    "no": "A noisy street full of trucks.",
+    "gap": "After the storm, the sea was ___ again.",
+    "j": "穏やかな、静かな"
+   },
+   {
+    "e": "mess with someone",
+    "m": "to joke with someone or try to fool them",
+    "x": "Relax, I’m just *messing with* you.",
+    "yes": "“I ate your lunch! … No, I didn’t. I’m joking.”",
+    "no": "“I ate your lunch. I’m sorry.”",
+    "gap": "It is not kind to ___ who is having a bad day."
+   },
+   {
+    "e": "doesn't count",
+    "m": "is not accepted as real or important",
+    "x": "You looked at the answers, so it *doesn’t count*.",
+    "yes": "“That goal was after the whistle. No point.”",
+    "no": "“What a goal! One point!”",
+    "gap": "“That jump was only practice, so it ___,” said the judge."
+   },
+   {
+    "e": "let loose",
+    "m": "to relax and act freely, or to start with great force",
+    "x": "On Friday night, everyone *lets loose* and dances.",
+    "yes": "A quiet man dances on the table at a party.",
+    "no": "A quiet man reads in the corner.",
+    "gap": "You have worked hard all week. Go to the party and ___!"
+   }
+  ],
+  "coming": "Jay and his aunts spend a day at the beach. People there have ideas about where he belongs.",
+  "think": "Who decides where you belong: you, or other people?"
+ },
+ {
+  "n": 29,
+  "t": "Its Center Unsolved",
+  "p": [
+   187,
+   188
+  ],
+  "w": [
+   {
+    "e": "selfless",
+    "m": "caring more about other people than about yourself",
+    "x": "It was a *selfless* act to give away his only coat.",
+    "yes": "He gives his seat and his food to others first.",
+    "no": "He takes the biggest piece.",
+    "gap": "She is a ___ person who always helps others first.",
+    "j": "無私の"
+   },
+   {
+    "e": "whatsoever",
+    "m": "at all",
+    "x": "I have no idea *whatsoever*.",
+    "yes": "“I know nothing about it. Zero.”",
+    "no": "“I know a little about it.”",
+    "gap": "There was no food ___ in the house, not even bread.",
+    "j": "まったく（～ない）"
+   },
+   {
+    "e": "toss and turn",
+    "m": "to move around in bed because you cannot sleep",
+    "x": "I *tossed and turned* all night before the test.",
+    "yes": "It is 4 a.m. You roll to one side, then to the other.",
+    "no": "You sleep well and wake up fresh.",
+    "gap": "When I am worried, I ___ and never fall asleep."
+   },
+   {
+    "e": "bug someone",
+    "m": "to annoy or worry someone",
+    "x": "Something has been *bugging* me all day.",
+    "yes": "Your little brother pokes your arm again and again while you study.",
+    "no": "Your little brother reads quietly in his room.",
+    "gap": "If you want to ___, ask the same question again and again."
+   },
+   {
+    "e": "sting",
+    "m": "to hurt sharply, in your body or your feelings",
+    "x": "Her words *stung*.",
+    "yes": "You see that your friend has blocked you.",
+    "no": "You see that your friend has sent you a heart.",
+    "gap": "It will ___ a little when I clean the cut."
+   }
+  ],
+  "coming": "Jay has only a little time left in Manila. He still has more questions than answers.",
+  "think": "Can you keep going if you may never get the whole answer?"
+ },
+ {
+  "n": 30,
+  "t": "Another Day in the Minefield",
+  "p": [
+   189,
+   196
+  ],
+  "w": [
+   {
+    "e": "evil",
+    "m": "very bad and cruel",
+    "x": "The story is about an *evil* king.",
+    "yes": "A man enjoys hurting people.",
+    "no": "A man forgets to say thank you.",
+    "gap": "The movie is about a hero who fights an ___ witch.",
+    "j": "悪"
+   },
+   {
+    "e": "scar",
+    "m": "a mark that stays after a cut or a hurt gets better",
+    "x": "He has a *scar* on his chin from a fall.",
+    "yes": "The cut closed a year ago, but you can still see a line.",
+    "no": "The cut is new, and it is bleeding.",
+    "gap": "The wound healed, but it left a ___ on her arm.",
+    "j": "傷跡"
+   },
+   {
+    "e": "broadcast",
+    "m": "to send out information so that many people hear or see it",
+    "x": "The TV station *broadcast* the game live.",
+    "yes": "You post the news for the whole world to see.",
+    "no": "You whisper the news to one friend.",
+    "gap": "Please don’t ___ my secret to the whole school!",
+    "j": "放送する"
+   },
+   {
+    "e": "piece together",
+    "m": "to understand something by joining many small facts",
+    "x": "Police tried to *piece together* what happened.",
+    "yes": "You use a ticket, a photo, and a note to work out the story.",
+    "no": "Someone tells you the whole story.",
+    "gap": "We have only a few clues, but we can ___ the story."
+   },
+   {
+    "e": "take something for granted",
+    "m": "to forget that something is valuable because you always have it",
+    "x": "Don’t *take* clean water *for granted*.",
+    "yes": "You never think about electricity until it stops.",
+    "no": "You say thank you for each meal.",
+    "gap": "You may ___ until the day you lose it."
+   }
+  ],
+  "coming": "Jay studies Jun’s website and thinks about the messages he got. He starts to put the pieces together.",
+  "think": "Is it brave or foolish to publish the truth when it is dangerous?"
+ },
+ {
+  "n": 31,
+  "t": "Go Back to Sleep",
+  "p": [
+   197,
+   199
+  ],
+  "w": [
+   {
+    "e": "tangible",
+    "m": "real, so that you can touch or see it",
+    "x": "The letters were *tangible* proof that he cared.",
+    "yes": "A ring that you can hold in your hand.",
+    "no": "A dream that you had last night.",
+    "gap": "We need ___ proof, such as a photo or a letter.",
+    "j": "具体的な、目に見える"
+   },
+   {
+    "e": "repetition",
+    "m": "when something is said or done again and again",
+    "x": "You learn a dance through *repetition*.",
+    "yes": "You practice the same line fifty times.",
+    "no": "You read a line one time.",
+    "gap": "The ___ of the same three notes made me sleepy.",
+    "j": "繰り返し"
+   },
+   {
+    "e": "do someone's memory justice",
+    "m": "to remember a dead person in the good way that they deserve",
+    "x": "I hope my speech *did his memory justice*.",
+    "yes": "You tell people how good and brave your grandfather was.",
+    "no": "You forget your grandfather’s birthday.",
+    "gap": "It is hard to ___ in one short speech at a funeral."
+   },
+   {
+    "e": "not have the heart to",
+    "m": "to be unable to do something because it would make someone sad",
+    "x": "I *didn’t have the heart to* tell him the truth.",
+    "yes": "Your little brother’s drawing is bad, but you say, “It’s nice.”",
+    "no": "You tell your little brother, “This drawing is bad.”",
+    "gap": "She looked so happy that I did ___ tell her about the mistake."
+   },
+   {
+    "e": "keep someone out of it",
+    "m": "to not bring a person into a problem",
+    "x": "This is between you and me. *Keep my sister out of it*.",
+    "yes": "“Please don’t tell them my name.”",
+    "no": "“Please tell everyone my name.”",
+    "gap": "If a friend did nothing wrong, tell the teacher that. It is right to ___."
+   }
+  ],
+  "coming": "It is Jay’s last night with his aunts before the trip to his grandparents. They remember Jun together.",
+  "think": "What small thing about a person do you remember after they are gone?"
+ },
+ {
+  "n": 32,
+  "t": "Bravery as if It Were My Own",
+  "p": [
+   200,
+   212
+  ],
+  "w": [
+   {
+    "e": "bravery",
+    "m": "when you do something even though you are afraid",
+    "x": "The firefighter got a medal for *bravery*.",
+    "yes": "You are afraid of water, but you jump in to save a child.",
+    "no": "You swim every day because it is fun.",
+    "gap": "It took great ___ to speak in front of the angry crowd.",
+    "j": "勇気"
+   },
+   {
+    "e": "coward",
+    "m": "a person who runs away from danger or hard things",
+    "x": "He called me a *coward* because I would not jump.",
+    "yes": "He sees his friend in trouble and runs away.",
+    "no": "He sees his friend in trouble and helps.",
+    "gap": "I felt like a ___ because I said nothing.",
+    "j": "臆病者"
+   },
+   {
+    "e": "humiliated",
+    "m": "feeling very ashamed because others saw you look weak or stupid",
+    "x": "She felt *humiliated* when they laughed at her.",
+    "yes": "The teacher reads your worst mistake to the whole class.",
+    "no": "The teacher praises you in front of the class.",
+    "gap": "He felt ___ when the whole class laughed at him, and he wanted to hide.",
+    "j": "恥をかかされた、屈辱を感じた"
+   },
+   {
+    "e": "irritated",
+    "m": "a little angry",
+    "x": "He was *irritated* by the noise.",
+    "yes": "Someone taps a pen on the desk for an hour.",
+    "no": "Someone brings you a cold drink on a hot day.",
+    "gap": "She gets ___ when people chew loudly.",
+    "j": "イライラした"
+   },
+   {
+    "e": "reassurance",
+    "m": "kind words or acts that make someone less worried",
+    "x": "The boy looked at his mother for *reassurance*.",
+    "yes": "“You’re doing fine. I’m right here.”",
+    "no": "“You’re doing it wrong again.”",
+    "gap": "She was afraid before the operation, and the doctor’s ___ helped her.",
+    "j": "安心させる言葉、安心"
+   }
+  ],
+  "coming": "The whole family meets at the grandparents’ house in the country. Jay learns something new about Grace.",
+  "think": "Is being brave the same as not being afraid?"
+ },
+ {
+  "n": 33,
+  "t": "The Darkness Uninterrupted",
+  "p": [
+   214,
+   217
+  ],
+  "w": [
+   {
+    "e": "intervene",
+    "m": "to step in to stop or change something",
+    "x": "A teacher *intervened* and stopped the fight.",
+    "yes": "Two boys are fighting. You step between them.",
+    "no": "Two boys are fighting. You watch.",
+    "gap": "If they start to hit each other, please ___.",
+    "j": "介入する、仲裁する"
+   },
+   {
+    "e": "obey",
+    "m": "to do what a person or a rule tells you",
+    "x": "The dog *obeys* every command.",
+    "yes": "“Sit down.” He sits down.",
+    "no": "“Sit down.” He stays standing.",
+    "gap": "Soldiers must ___ orders.",
+    "j": "従う"
+   },
+   {
+    "e": "bitterly",
+    "m": "with anger and sadness that will not go away",
+    "x": "“You never came to see me,” she said *bitterly*.",
+    "yes": "He is still angry about something from ten years ago.",
+    "no": "He laughs about something from ten years ago.",
+    "gap": "She complained ___ that nobody had ever helped her.",
+    "j": "ひどく、苦々しく"
+   },
+   {
+    "e": "unsure",
+    "m": "not certain",
+    "x": "I was *unsure* about what to say.",
+    "yes": "“Maybe it’s left… or maybe it’s right.”",
+    "no": "“It’s left. I know it.”",
+    "gap": "He was ___ of the answer, so he did not raise his hand.",
+    "j": "確信がない"
+   },
+   {
+    "e": "hold your ground",
+    "m": "to not move back or change your mind when someone pushes you",
+    "x": "She *held her ground* and did not say sorry.",
+    "yes": "He steps close and shouts, but you stay where you are.",
+    "no": "He steps close and shouts, and you run away.",
+    "gap": "They will try to scare you, but you must ___."
+   }
+  ],
+  "coming": "In the dark yard, Jay and Grace face their uncle. This time, Jay does not step back.",
+  "think": "How do you disagree with someone who has much more power than you?"
+ },
+ {
+  "n": 34,
+  "t": "New Life",
+  "p": [
+   218,
+   226
+  ],
+  "w": [
+   {
+    "e": "justify",
+    "m": "to give a good reason for something",
+    "x": "How can you *justify* spending so much money?",
+    "yes": "“I was late because I stopped to help a hurt man.”",
+    "no": "“I was late.”",
+    "gap": "Nothing can ___ hurting an innocent person.",
+    "j": "正当化する"
+   },
+   {
+    "e": "sanctuary",
+    "m": "a safe place",
+    "x": "The library was my *sanctuary* when I was young.",
+    "yes": "People run into a church, where no one can hurt them.",
+    "no": "People stand in the open in a storm.",
+    "gap": "The old church became a ___ for people who had to leave their homes.",
+    "j": "聖域、礼拝堂"
+   },
+   {
+    "e": "alert",
+    "m": "awake and watching carefully",
+    "x": "A good driver must stay *alert*.",
+    "yes": "The guard hears every small sound.",
+    "no": "The guard is half asleep.",
+    "gap": "Walk home with a friend and stay ___.",
+    "j": "知らせる、警告する"
+   },
+   {
+    "e": "puzzled",
+    "m": "confused because you do not understand something",
+    "x": "She had a *puzzled* look on her face.",
+    "yes": "“That’s strange. Why is the door open?”",
+    "no": "“Of course. I left the door open.”",
+    "gap": "I was ___ by his message, because it made no sense.",
+    "j": "困惑した"
+   },
+   {
+    "e": "immature",
+    "m": "acting like a much younger person",
+    "x": "Throwing food is *immature*.",
+    "yes": "A grown man throws the cards on the floor because he lost.",
+    "no": "A grown man says “Good game” after he loses.",
+    "gap": "It was ___ of him to hide her bag as a joke.",
+    "j": "幼稚な"
+   }
+  ],
+  "coming": "Before sunrise, Jay and Grace go to find their other uncle, the priest. He may be the last person who can answer Jay’s questions.",
+  "think": "Do you always want the truth, even if it hurts?"
+ },
+ {
+  "n": 35,
+  "t": "Headfirst Across the Muddy Grass",
+  "p": [
+   227,
+   228
+  ],
+  "w": [
+   {
+    "e": "meaningless",
+    "m": "with no meaning or importance",
+    "x": "The numbers were *meaningless* to me.",
+    "yes": "You see letters in a language that you cannot read.",
+    "no": "You read a letter from your best friend.",
+    "gap": "Without love, all his money felt ___.",
+    "j": "無意味な"
+   },
+   {
+    "e": "clobber",
+    "m": "to beat someone very easily in a game",
+    "x": "They *clobbered* us 10–0.",
+    "yes": "Your team loses by nine goals.",
+    "no": "Your team loses by one goal.",
+    "gap": "They are much better than us. They are going to ___ us."
+   },
+   {
+    "e": "keep score",
+    "m": "to count the points in a game",
+    "x": "We were only playing for fun, so nobody *kept score*.",
+    "yes": "“That’s five for you and three for me.”",
+    "no": "“I don’t know who is winning.”",
+    "gap": "I’ll ___ on this paper, so we know who wins."
+   },
+   {
+    "e": "lose interest",
+    "m": "to stop caring about something",
+    "x": "The baby played for a minute and then *lost interest*.",
+    "yes": "Halfway through the movie, you start looking at your phone.",
+    "no": "You watch the whole movie and want more.",
+    "gap": "If the lesson is too long, the children will ___."
+   },
+   {
+    "e": "chase down",
+    "m": "to run after someone or something and catch it",
+    "x": "She *chased down* the bus and got on.",
+    "yes": "The dog runs after the ball and gets it.",
+    "no": "The dog watches the ball roll away.",
+    "gap": "My hat blew away, and I had to ___ the hat before it went into the river."
+   }
+  ],
+  "coming": "This short chapter is a memory. Jay and Jun are children, and they play soccer in the rain.",
+  "think": "Why do we remember some ordinary days for our whole lives?"
+ },
+ {
+  "n": 36,
+  "t": "To Resurrect",
+  "p": [
+   229,
+   229
+  ],
+  "w": [
+   {
+    "e": "determined",
+    "m": "sure that you will do something, and not willing to stop",
+    "x": "She was *determined* to finish the race.",
+    "yes": "“I’ll try again and again until I can do it.”",
+    "no": "“This is hard. I quit.”",
+    "gap": "He failed twice, but he was ___ to pass.",
+    "j": "決意した、断固とした"
+   },
+   {
+    "e": "play out",
+    "m": "to happen in a certain way",
+    "x": "Let’s wait and see how things *play out*.",
+    "yes": "You watch how a problem develops from start to end.",
+    "no": "You stop the problem before it starts.",
+    "gap": "I do not know how the story will ___."
+   },
+   {
+    "e": "worth it",
+    "m": "good enough for the time, money, or pain that it costs",
+    "x": "The climb was hard, but the view was *worth it*.",
+    "yes": "“It took all day, but I’m so glad I did it.”",
+    "no": "“It took all day, and I got nothing.”",
+    "gap": "The ticket cost a lot, but the show was ___."
+   }
+  ],
+  "coming": "This is a very short chapter. Jay thinks about his search and asks if it helped anyone.",
+  "think": "Is it still worth finding the truth when it does not fix anything?"
+ },
+ {
+  "n": 37,
+  "t": "How to Live Without Him",
+  "p": [
+   230,
+   232
+  ],
+  "w": [
+   {
+    "e": "faith",
+    "m": "strong belief or trust",
+    "x": "I have *faith* in you.",
+    "yes": "“I can’t prove it, but I believe in you.”",
+    "no": "“I don’t trust you at all.”",
+    "gap": "She never lost ___ in her son, even when others did.",
+    "j": "信頼、信念"
+   },
+   {
+    "e": "memorial",
+    "m": "something that helps people remember someone who has died",
+    "x": "They built a *memorial* to the soldiers.",
+    "yes": "People light candles and share stories about their dead friend.",
+    "no": "People share cake at a birthday party.",
+    "gap": "The town held a ___ for the people who died in the fire.",
+    "j": "追悼式、記念碑"
+   },
+   {
+    "e": "worthless",
+    "m": "with no value",
+    "x": "The ring was *worthless*. It was only plastic.",
+    "yes": "Old money that no shop will take.",
+    "no": "An old painting that costs a million dollars.",
+    "gap": "He felt ___ because nobody listened to him.",
+    "j": "価値のない"
+   },
+   {
+    "e": "challenge",
+    "m": "something difficult that tests you",
+    "x": "Learning to read music was a *challenge* for me.",
+    "yes": "A hard puzzle that makes you think.",
+    "no": "A door that opens by itself.",
+    "gap": "The mountain was a real ___, even for good climbers.",
+    "j": "異議を唱える"
+   },
+   {
+    "e": "deep down",
+    "m": "in your true feelings, which you may not show",
+    "x": "*Deep down*, he knew she was right.",
+    "yes": "He says he doesn’t care, but inside he does.",
+    "no": "He says he doesn’t care, and he really doesn’t.",
+    "gap": "She acts tough, but ___ she is kind."
+   }
+  ],
+  "coming": "Jay and Grace talk honestly about Jun. They ask themselves how to live without him.",
+  "think": "Can a good person do a bad thing and still be good?"
+ },
+ {
+  "n": 38,
+  "t": "All the Darkness in the World",
+  "p": [
+   234,
+   239
+  ],
+  "w": [
+   {
+    "e": "defy",
+    "m": "to refuse to follow a person or a rule",
+    "x": "She *defied* her parents and went to the party.",
+    "yes": "“You said I can’t go. I’m going.”",
+    "no": "“You said I can’t go. OK, I’ll stay.”",
+    "gap": "The king said, “No singing!” But some people chose to ___ him, and they sang.",
+    "j": "逆らう"
+   },
+   {
+    "e": "harm",
+    "m": "damage or hurt",
+    "x": "I meant no *harm*. It was a joke.",
+    "yes": "A dog bites a child.",
+    "no": "A dog plays with a child.",
+    "gap": "Too much sun can do ___ to your skin.",
+    "j": "害"
+   },
+   {
+    "e": "torment",
+    "m": "very great pain in your body or mind",
+    "x": "He lived with the *torment* of not knowing the truth.",
+    "yes": "For years, she cannot sleep because of what she saw.",
+    "no": "For one minute, she cannot find her pen.",
+    "gap": "The long wait for news of her missing son was a ___.",
+    "j": "苦しみ"
+   },
+   {
+    "e": "subside",
+    "m": "to become less strong",
+    "x": "The rain began to *subside*.",
+    "yes": "The pain was bad this morning. Now it is almost gone.",
+    "no": "The pain was bad this morning. Now it is worse.",
+    "gap": "Wait here until the storm starts to ___.",
+    "j": "おさまる、静まる"
+   },
+   {
+    "e": "signify",
+    "m": "to mean something",
+    "x": "A white flag can *signify* that you want to stop fighting.",
+    "yes": "A red light tells you to stop.",
+    "no": "A light makes the room bright.",
+    "gap": "What does this symbol ___? Does it mean “danger”?",
+    "j": "意味する、示す"
+   }
+  ],
+  "coming": "The family gathers in the evening to remember Jun together. Each person can speak, and Jay has something to read.",
+  "think": "If you had one minute to speak about someone you lost, what would you say?"
+ },
+ {
+  "n": 39,
+  "t": "A Seed",
+  "p": [
+   240,
+   241
+  ],
+  "w": [
+   {
+    "e": "enforce",
+    "m": "to make sure that people follow a rule or a law",
+    "x": "The police *enforce* the law.",
+    "yes": "A guard stops everyone who has no ticket.",
+    "no": "A guard writes a new rule.",
+    "gap": "It is easy to make a rule, but harder to ___ it.",
+    "j": "（法律などを）施行する、守らせる"
+   },
+   {
+    "e": "plant a seed",
+    "m": "to start an idea that may grow later",
+    "x": "One good book can *plant a seed* in a child’s mind.",
+    "yes": "A teacher says one thing, and years later you become a doctor.",
+    "no": "A teacher says one thing, and you forget it forever.",
+    "gap": "You may not change his mind today, but you can ___."
+   },
+   {
+    "e": "overnight",
+    "m": "very quickly, or during one night",
+    "x": "She became famous *overnight*.",
+    "yes": "On Monday nobody knows him. On Tuesday everyone does.",
+    "no": "He slowly becomes known over twenty years.",
+    "gap": "You cannot learn a language ___. It takes years."
+   },
+   {
+    "e": "turn your back on",
+    "m": "to stop helping or supporting someone or something",
+    "x": "He never *turned his back on* his friends.",
+    "yes": "Your friend needs you, and you walk away.",
+    "no": "Your friend needs you, and you stay.",
+    "gap": "A good friend helped you when you were poor. Never ___ her."
+   },
+   {
+    "e": "make eye contact",
+    "m": "to look into someone’s eyes while they look into yours",
+    "x": "He was ashamed and did not *make eye contact*.",
+    "yes": "You look at her, and she looks at you.",
+    "no": "You look at the floor while she speaks.",
+    "gap": "In a job interview, you should smile and ___."
+   }
+  ],
+  "coming": "The next day feels quiet. Jay wonders if anything has changed in his family.",
+  "think": "Can one evening change a person? How would you know?"
+ },
+ {
+  "n": 40,
+  "t": "Every Detail of This Finite Moment",
+  "p": [
+   242,
+   242
+  ],
+  "w": [
+   {
+    "e": "finite",
+    "m": "with an end or a limit",
+    "x": "Water is a *finite* resource, so do not waste it.",
+    "yes": "You have ten coins. When they are gone, there are no more.",
+    "no": "The numbers go on forever.",
+    "gap": "Our time together is ___, so let’s enjoy it.",
+    "j": "有限の"
+   },
+   {
+    "e": "in turn",
+    "m": "one after another",
+    "x": "She shook hands with each guest *in turn*.",
+    "yes": "First Ana speaks, then Ben, then Carl.",
+    "no": "Ana, Ben, and Carl all speak at the same time.",
+    "gap": "The teacher asked each student ___ to read one line."
+   },
+   {
+    "e": "there are no guarantees",
+    "m": "nobody can promise that something will happen",
+    "x": "You can work hard, but *there are no guarantees*.",
+    "yes": "“It will probably work, but I can’t promise.”",
+    "no": "“It will work. I promise.”",
+    "gap": "The doctor will do her best, but ___."
+   }
+  ],
+  "coming": "This chapter is one page. Jay says goodbye to his family and tries to remember everything.",
+  "think": "If you knew that you might not see someone again, what would you want to remember?"
+ },
+ {
+  "n": 41,
+  "t": "Our Separate Ways",
+  "p": [
+   243,
+   246
+  ],
+  "w": [
+   {
+    "e": "perspective",
+    "m": "the way that you see or think about something",
+    "x": "Living abroad changed my *perspective*.",
+    "yes": "You hear your brother’s side and see the problem differently.",
+    "no": "You hear your brother’s side and cover your ears.",
+    "gap": "From the child’s ___, the dog looked like a giant.",
+    "j": "視点、見方"
+   },
+   {
+    "e": "gather your thoughts",
+    "m": "to get your ideas in order before you speak",
+    "x": "Give me a minute to *gather my thoughts*.",
+    "yes": "You stop, breathe, and think about what to say.",
+    "no": "You say the first thing that comes into your head.",
+    "gap": "Take a minute to ___ before you answer."
+   },
+   {
+    "e": "in a new light",
+    "m": "in a different way than before",
+    "x": "After that talk, I saw my father *in a new light*.",
+    "yes": "You thought he was mean. Now you know why he acts like that.",
+    "no": "You thought he was mean, and you still do.",
+    "gap": "The letter made me see her ___. I had been wrong about her."
+   },
+   {
+    "e": "keep in touch",
+    "m": "to continue to write or speak to someone",
+    "x": "We promised to *keep in touch* after graduation.",
+    "yes": "You send your old friend a message every month.",
+    "no": "You delete your old friend’s number.",
+    "gap": "I am moving to Canada, but let’s ___ by email."
+   },
+   {
+    "e": "let go of",
+    "m": "to stop holding something or someone",
+    "x": "Don’t *let go of* the rope!",
+    "yes": "You open your hand, and the balloon flies away.",
+    "no": "You hold the balloon more tightly.",
+    "gap": "The little girl was scared and would not ___ her mother’s hand."
+   }
+  ],
+  "coming": "Jay meets Mia one last time before he flies home. She has an idea about his story.",
+  "think": "Who has the right to tell the story of someone who has died?"
+ },
+ {
+  "n": 42,
+  "t": "Patron Saints of Nothing",
+  "p": [
+   247,
+   253
+  ],
+  "w": [
+   {
+    "e": "concede",
+    "m": "to say that something is true or that you lost, although you do not want to",
+    "x": "“OK, you were right,” he *conceded*.",
+    "yes": "After a long argument: “Fine. You win.”",
+    "no": "After a long argument: “I will never agree!”",
+    "gap": "She had to ___ that his plan was better than hers.",
+    "j": "（しぶしぶ）認める"
+   },
+   {
+    "e": "fulfill",
+    "m": "to do what you promised or hoped to do",
+    "x": "He *fulfilled* his dream of visiting Rome.",
+    "yes": "You promised to call, and you call.",
+    "no": "You promised to call, and you forget.",
+    "gap": "She worked hard to ___ her promise to her mother.",
+    "j": "（夢・約束を）果たす、実現する"
+   },
+   {
+    "e": "homeland",
+    "m": "the country where you were born or your family comes from",
+    "x": "After thirty years, he returned to his *homeland*.",
+    "yes": "The country where your family has always lived.",
+    "no": "A country that you visited for one week.",
+    "gap": "She lives in Canada, but Vietnam is her ___.",
+    "j": "祖国、故郷"
+   },
+   {
+    "e": "lifetime",
+    "m": "the time that a person is alive",
+    "x": "She saw many changes in her *lifetime*.",
+    "yes": "From the day you are born to the day you die.",
+    "no": "From Monday to Friday.",
+    "gap": "A chance like this comes only once in a ___.",
+    "j": "一生、生涯"
+   },
+   {
+    "e": "hold back",
+    "m": "to stop yourself from saying or showing what you feel",
+    "x": "She told him everything. She didn’t *hold back*.",
+    "yes": "You want to say more, but you stop.",
+    "no": "You say everything you feel.",
+    "gap": "Tell me what you really think. Please don’t ___."
+   }
+  ],
+  "coming": "Jay flies home, and his father is waiting for him. Jay has made a decision.",
+  "think": "Who is the “patron saint of nothing” in this book? Look for more than one answer."
+ }
+]
